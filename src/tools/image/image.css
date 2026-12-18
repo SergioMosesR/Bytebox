@@ -1,0 +1,220 @@
+.image-work {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(310px, 32%);
+  gap: 24px;
+  margin-top: 33px;
+  align-items: start;
+}
+.image-work h2 {
+  font-size: 22px;
+  letter-spacing: -0.035em;
+}
+.image-work small {
+  color: var(--subtle);
+  font-size: 13px;
+  line-height: 1.55;
+}
+.file-column,
+.settings,
+.results,
+.settings label {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  min-width: 0;
+}
+.settings,
+.files,
+.dropzone {
+  border-radius: 16px;
+  background: var(--panel);
+  border: 1px solid var(--line);
+  margin: 0;
+}
+.settings {
+  padding: 24px;
+  gap: 20px;
+}
+.settings h2,
+.settings span,
+.text-button,
+.progress,
+.result-title,
+.file-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.settings h2 svg,
+.progress {
+  color: var(--accent);
+}
+.settings label {
+  gap: 9px;
+  font-size: 14px;
+  font-weight: 600;
+}
+.settings label span b {
+  margin-left: auto;
+  color: var(--accent);
+}
+.settings small {
+  margin-top: -12px;
+  color: var(--muted);
+}
+.settings input {
+  width: 100%;
+  accent-color: var(--accent);
+  margin: 3px 0;
+}
+.settings select {
+  background: var(--bg);
+  font-weight: 500;
+  max-width: 100%;
+}
+.settings .btn {
+  min-height: 48px;
+}
+.memory {
+  padding-top: 18px;
+  border-top: 1px solid var(--line);
+}
+.dropzone {
+  border: 1.5px dashed #62616f;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  min-height: 410px;
+  padding: 32px 18px;
+  background:
+    radial-gradient(ellipse at top, #aea0ff0c, transparent 80%), #1e2027;
+}
+.dropzone.compact {
+  min-height: 0;
+  flex-direction: row;
+  justify-content: space-between;
+  padding: 17px;
+  gap: 10px;
+}
+.dropzone.drag {
+  border-color: var(--accent);
+  background: #312425;
+}
+.dropzone h2 {
+  font-size: clamp(22px, 2vw, 30px);
+}
+.dropzone p {
+  font-size: 14px;
+  color: var(--muted);
+  margin: 12px 0 25px;
+}
+.dropzone small {
+  margin-top: 11px;
+}
+.dropzone .btn-primary {
+  padding: 13px 25px;
+}
+.photo-stack {
+  color: var(--lilac);
+  margin-bottom: 25px;
+  transform: rotate(-8deg);
+  filter: drop-shadow(5px 7px 0 #7764ba45);
+}
+.text-button {
+  font-size: 14px;
+  color: var(--accent);
+  font-weight: 600;
+  align-self: center;
+}
+.text-button:hover {
+  text-decoration: underline;
+}
+.results {
+  margin-top: 14px;
+}
+.result-title {
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+.file-row {
+  padding: 14px;
+  gap: 12px;
+}
+.file-row + .file-row {
+  border-top: 1px solid var(--line);
+}
+.file-row button:not(.btn) {
+  color: var(--muted);
+  padding: 4px;
+  display: flex;
+}
+.file-row button:hover:not(:disabled) {
+  color: var(--accent);
+}
+.thumb {
+  width: 48px;
+  height: 48px;
+  flex: none;
+  display: grid;
+  place-items: center;
+  border-radius: 7px;
+  background: var(--raised);
+  color: var(--lilac);
+  overflow: hidden;
+}
+.thumb img {
+  display: block;
+  width: 48px;
+  height: 48px;
+  object-fit: contain;
+}
+.filename {
+  display: grid;
+  gap: 3px;
+  flex: 1;
+  min-width: 0;
+}
+.filename strong {
+  font-size: 14px;
+  font-weight: 600;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+  overflow: hidden;
+}
+.progress {
+  overflow-wrap: anywhere;
+  display: block;
+}
+.progress svg {
+  animation: rotate 1s linear infinite;
+  vertical-align: middle;
+  margin-right: 9px;
+}
+@keyframes rotate {
+  to {
+    transform: rotate(360deg);
+  }
+}
+@media (max-width: 850px) {
+  .image-work {
+    grid-template-columns: 1fr;
+    gap: 18px;
+    margin-top: 24px;
+  }
+  .dropzone {
+    min-height: 305px;
+    padding: 23px 12px;
+  }
+  .settings {
+    padding: 20px;
+  }
+  .file-row {
+    padding: 12px;
+    gap: 7px;
+  }
+  .file-row .btn-small {
+    padding: 7px;
+  }
+}
